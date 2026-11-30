@@ -1,6 +1,6 @@
 {% set python_min = "3.11" %}
 {% set name = "py4D-browser" %}
-{% set version = "1.5.3" %}
+{% set version = "1.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/py4d_browser-{{ version }}.tar.gz
-  sha256: 9639e777c42f41cbfacbd51f793b99e8d385dfe71c2315c4c972d39959dfd963
+  sha256: 7c0b8c29bb6042530fcf949f82e51522545325755b0b5ad7a621124a86cb2cf2
 
 build:
   entry_points:
